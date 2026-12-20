@@ -1,29 +1,46 @@
-# HUM – Smart PPT Simplification and Audio Learning Assistant
+# HUM – Smart Learning Assistant
 
-## Project Description
-HUM is a smart learning assistant designed to help students understand their study materials easily. It converts PPT and PDF study materials into simple notes, important questions, and audio explanations.
+### PPT/PDF Simplification and Audio-Based Learning System
 
-## Objectives
-- Make learning easier for students.
-- Simplify complex study materials.
-- Save students' study time.
-- Support learning through audio explanations.
+## About the Project
 
-## Technologies Used
-- Python
-- Flask
-- HTML
-- CSS
-- JavaScript
+HUM is a Python-based learning assistant designed to help students understand their study materials more easily. It reads PDF and PowerPoint files and provides simple notes, suggested important questions, and audio explanations.
 
 ## Key Features
-1. Upload PPT and PDF study materials.
-2. Generate simple notes.
-3. Generate important questions.
-4. Provide audio explanations.
 
-## Project Outcome
-HUM makes studying easier by converting lengthy study materials into simple and understandable learning content.
+- **Study Material Upload:** Read PDF and PPTX files.
+- **Simple Notes:** Convert extracted content into easy-to-read sentences.
+- **Important Questions:** Suggest questions based on matching topics and keywords.
+- **Audio Explanation:** Read study notes aloud using text-to-speech.
+
+## Technologies Used
+
+- Python
+- PyPDF
+- python-pptx
+- pyttsx3
+
+## How to Run
+
+1. Install Python.
+2. Install the required packages:
+
+   `python -m pip install pypdf python-pptx pyttsx3`
+
+3. Run the application:
+
+   `python app.py`
+
+## Project Objective
+
+To make studying easier by simplifying lengthy study materials, saving students' time, and supporting audio-based learning.
+
+## Future Improvements
+
+- Develop a web application.
+- Improve automatic note generation.
+- Add more learning features.
 
 ## Developed By
-K. AKSHAYA.
+
+**K. AKSHAYA**
