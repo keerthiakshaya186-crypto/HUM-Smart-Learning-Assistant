@@ -40,7 +40,3 @@ To make studying easier by simplifying lengthy study materials, saving students'
 - Develop a web application.
 - Improve automatic note generation.
 - Add more learning features.
-
-## Developed By
-
-**K. AKSHAYA**
